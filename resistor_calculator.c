@@ -92,7 +92,6 @@ int main(void){
 
   printf("Resistor Calculator\n\n");
   printf("DO NOT input other color than the following:\n");
-  printf("%s\n", color.band3);
 
   int len = sizeof(color_table) / sizeof(color_table[0]);
   
@@ -109,7 +108,6 @@ int main(void){
     scanf("%d", &band_amount);
   }
 
-  //while (getchar() != '\n');
 
   if (band_amount == 4){
 
